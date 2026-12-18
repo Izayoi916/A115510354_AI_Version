@@ -10,9 +10,12 @@
 
 ```text
 .
-├── index.html        # 首頁：介紹、故事、核心玩法、陣營、新手生存守則、預告片
-├── shop.html         # 遊戲版本：Standard／Edge of Darkness／The Unheard
+├── index.html        # 首頁：介紹、故事、核心玩法、陣營、主要地圖、武器類型（可篩選）、商人、FAQ、新手生存守則、預告片
+├── guide.html        # 新手指南：開局流程、裝備選擇、撤離教學、醫療基礎、常見新手錯誤
+├── shop.html         # 遊戲版本：Standard／Edge of Darkness／The Unheard 與版本比較表
 ├── contact.html      # 聯絡資訊、資料來源與聲明
+├── js/
+│   └── main.js       # 武器分類篩選、捲動淡入動畫、回到頂部按鈕
 └── css/
     ├── style.css     # 合併原 style.css + style1.css 後整理的主樣式
     └── style2.css    # footer 樣式（沿用原檔，僅改字型路徑）
@@ -23,7 +26,8 @@
 ### 三頁共通
 
 - `lang="zh-Hant"`，補上 `meta viewport` 與各頁 `meta description`。
-- 標題統一為「逃離塔科夫 Escape from Tarkov｜首頁／遊戲版本／聯絡」。
+- 標題統一為「逃離塔科夫 Escape from Tarkov｜首頁／新手指南／遊戲版本／聯絡」。
+- 導覽列新增「新手指南」連結；首頁下拉選單新增主要地圖／武器類型／商人／常見問題錨點。
 - 導覽列 active 狀態修正到各頁本身；「商品」改稱「遊戲版本」。
 - 移除無功能的 Search 表單，改為連到官方網站的按鈕。
 - 圖片補上有意義的 `alt`；外部連結加上 `target="_blank" rel="noopener"`。
@@ -40,6 +44,12 @@
 - 新增「核心玩法」卡片區（搜刮與撤離、分區醫療、槍械改裝、高風險高回報）。
 - 新增「主要陣營」區（BEAR、USEC、Scav）。
 - 新增「新手生存守則」清單。
+- 新增「主要地圖」卡片：Customs 海關、Factory 工廠、Woods 森林、Shoreline 海岸線、
+  Interchange 立交橋、Reserve 儲備站，含難度標示與特色簡述。
+- 新增「武器類型」卡片與分類篩選（全部／自動武器／精準射擊／近距離，vanilla JS 篩選）。
+- 新增「商人」簡介：Prapor、Therapist、Skier、Peacekeeper、Mechanic、Ragman、Jaeger、Fence。
+- 新增 FAQ 摺疊問答（Bootstrap accordion）：新手地圖、陣亡裝備、Scav 模式、保險、
+  PvE／PvP 差別、電腦配備（以官網為準）。
 - 輪播圖加上 caption；預告片保留 YouTube 連結，影片加上 poster 與響應式容器。
 - 修正原本寫錯的欄位 class。
 
@@ -50,7 +60,23 @@
   `alt` 改為正確的版本名稱。
 - 按鈕統一為「前往官網購買」，連到 https://www.escapefromtarkov.com/preorder-page 。
 - 加註：「價格僅供課堂展示，實際售價與版本內容以官方網站為準。」
+- 新增三版本比較表（倉庫大小、安全容器、初始裝備／聲望、PvE、競技場、季票、
+  團隊經驗加成等；不確定處標示「依官網為準」）。
 - 移除寫死的 inline `width` 與 inline 文字顏色，改由 CSS 控制。
+
+### guide.html（新增頁面）
+
+- 「新手指南」頁：開局流程（選陣營→配裝→進圖→搜刮→撤離）、裝備選擇建議、
+  撤離教學、醫療基礎表、常見新手錯誤。
+- 版型、導覽列與 footer 與其他頁一致，active 狀態為「新手指南」。
+
+### 互動效果（js/main.js）
+
+- 武器分類篩選按鈕（vanilla JS）。
+- 捲動淡入動畫（IntersectionObserver + CSS class，尊重 `prefers-reduced-motion`；
+  無 JS 時內容正常顯示）。
+- 卡片 hover 加強（上浮＋金色邊框與陰影）。
+- 回到頂部按鈕（捲動後顯示，平滑捲動回頂部）。
 
 ### contact.html
 

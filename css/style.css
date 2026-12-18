@@ -325,3 +325,173 @@ footer {
         margin: 0.5rem 0 0.75rem;
     }
 }
+
+/* ===== 擴充內容：地圖／武器／商人／FAQ／指南／互動 ===== */
+.section-intro {
+    color: #b8b2a4;
+    max-width: 720px;
+    margin: 0.5rem auto 0;
+}
+
+.map-zh {
+    color: var(--tarkov-khaki);
+    font-size: 1rem;
+    letter-spacing: 0.2rem;
+}
+
+.difficulty {
+    margin-bottom: 0.5rem;
+    color: #b8b2a4;
+}
+
+.difficulty-badge {
+    display: inline-block;
+    padding: 0.05rem 0.6rem;
+    border: 1px solid var(--tarkov-rust);
+    border-radius: 999px;
+    color: #e0654f;
+    font-size: 0.9rem;
+}
+
+.weapon-filters {
+    margin-top: 1rem;
+}
+
+.weapon-filter {
+    margin: 0.25rem;
+    border-color: var(--tarkov-gold);
+    color: var(--tarkov-khaki);
+}
+
+.weapon-filter:hover,
+.weapon-filter:focus,
+.weapon-filter.active {
+    background-color: var(--tarkov-gold);
+    border-color: var(--tarkov-gold);
+    color: #171613;
+}
+
+.weapon-cat {
+    color: #9db38a;
+    text-transform: uppercase;
+    letter-spacing: 0.15rem;
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+}
+
+.trader-card {
+    border-top-color: var(--tarkov-gold);
+}
+
+.map-card:hover,
+.weapon-card:hover,
+.trader-card:hover,
+.guide-step:hover {
+    transform: translateY(-6px) scale(1.01);
+    border-color: var(--tarkov-gold-light);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(178, 154, 96, 0.35);
+}
+
+/* FAQ accordion 深色化 */
+.faq-accordion .accordion-item {
+    background-color: rgba(21, 21, 21, 0.45);
+    border: 1px solid #514733;
+    color: var(--tarkov-text);
+}
+
+.faq-accordion .accordion-button {
+    background-color: #2e3324;
+    color: var(--tarkov-gold-light);
+    letter-spacing: 0.05rem;
+}
+
+.faq-accordion .accordion-button:not(.collapsed) {
+    background-color: #40392b;
+    color: #f0d99e;
+    box-shadow: none;
+}
+
+.faq-accordion .accordion-button:focus {
+    border-color: var(--tarkov-gold);
+    box-shadow: 0 0 0 0.2rem rgba(178, 154, 96, 0.35);
+}
+
+.faq-accordion .accordion-button::after {
+    filter: sepia(1) brightness(1.4);
+}
+
+/* 版本比較表 */
+.edition-compare-table thead th {
+    background-color: #2e3324;
+    color: var(--tarkov-gold-light);
+    white-space: nowrap;
+}
+
+.edition-compare-table tbody th {
+    width: auto;
+}
+
+/* 捲動淡入（僅在 JS 啟用時隱藏，避免無 JS 時內容消失） */
+.js-reveal .reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.js-reveal .reveal.revealed {
+    opacity: 1;
+    transform: none;
+}
+
+/* 回到頂部按鈕 */
+.back-to-top {
+    position: fixed;
+    right: 1.25rem;
+    bottom: 1.25rem;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    border: 1px solid var(--tarkov-gold);
+    background: linear-gradient(160deg, #353026, #171613);
+    color: var(--tarkov-gold-light);
+    font-size: 1.4rem;
+    line-height: 1;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s;
+    z-index: 1030;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.55);
+}
+
+.back-to-top:hover,
+.back-to-top:focus {
+    background: var(--tarkov-gold);
+    color: #171613;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .js-reveal .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .feature-card,
+    .edition-card,
+    .back-to-top {
+        transition: none;
+    }
+
+    .feature-card:hover,
+    .edition-card:hover {
+        transform: none;
+    }
+}

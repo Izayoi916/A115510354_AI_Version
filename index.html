@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="description" content="《逃離塔科夫》Escape from Tarkov 非官方粉絲介紹頁：遊戲介紹、故事背景、核心玩法、陣營與新手生存守則。" />
+    <meta name="description" content="《逃離塔科夫》Escape from Tarkov 非官方粉絲介紹頁：遊戲介紹、故事背景、核心玩法、陣營、主要地圖、武器類型、商人與常見問題。" />
     <title>逃離塔科夫 Escape from Tarkov｜首頁</title>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="css/style.css" />
@@ -49,10 +49,17 @@
                                 <li><a class="dropdown-item" href="#a2">故事</a></li>
                                 <li><a class="dropdown-item" href="#gameplay">核心玩法</a></li>
                                 <li><a class="dropdown-item" href="#factions">陣營</a></li>
+                                <li><a class="dropdown-item" href="#maps">主要地圖</a></li>
+                                <li><a class="dropdown-item" href="#weapons">武器類型</a></li>
+                                <li><a class="dropdown-item" href="#traders">商人</a></li>
+                                <li><a class="dropdown-item" href="#faq">常見問題</a></li>
                             </ul>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="shop.html">遊戲版本</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="guide.html">新手指南</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="contact.html">聯絡</a>
@@ -235,6 +242,234 @@
             </div>
         </section>
 
+
+        <section class="container content-panel" id="maps">
+            <h2 class="text-center">主要地圖</h2>
+            <p class="text-center section-intro">每張地圖的地形、物資分布與交戰節奏都不同。先熟悉一張地圖的出生點與撤離點，再逐步擴展。</p>
+            <div class="row g-4 mt-2">
+                <div class="col-md-6 col-lg-4">
+                    <article class="feature-card map-card h-100">
+                        <h3>Customs <span class="map-zh">海關</span></h3>
+                        <p class="difficulty">難度：<span class="difficulty-badge">中</span></p>
+                        <p>新手常接觸的經典地圖，倉庫、宿舍與海關大樓是交戰熱點；路線相對好學，但咽喉點容易被埋伏。</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <article class="feature-card map-card h-100">
+                        <h3>Factory <span class="map-zh">工廠</span></h3>
+                        <p class="difficulty">難度：<span class="difficulty-badge">高</span></p>
+                        <p>面積小、節奏快的室內地圖，出生後很快就會交火，適合練近距離戰鬥，但新手陣亡率通常偏高。</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <article class="feature-card map-card h-100">
+                        <h3>Woods <span class="map-zh">森林</span></h3>
+                        <p class="difficulty">難度：<span class="difficulty-badge">中</span></p>
+                        <p>大片林地與開闊地，狙擊與長距離交火常見；地標較少，容易迷路，先認清湖泊與山丘方位很重要。</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <article class="feature-card map-card h-100">
+                        <h3>Shoreline <span class="map-zh">海岸線</span></h3>
+                        <p class="difficulty">難度：<span class="difficulty-badge">中</span></p>
+                        <p>沿海地圖，中央的度假村（Resort）是高價值物資與激烈交戰區，外圍則較適合安靜搜刮與做任務。</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <article class="feature-card map-card h-100">
+                        <h3>Interchange <span class="map-zh">立交橋</span></h3>
+                        <p class="difficulty">難度：<span class="difficulty-badge">中高</span></p>
+                        <p>以大型購物中心為核心，室內光線昏暗、走廊複雜；物資豐富，但撤離路線與埋伏點需要熟悉。</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <article class="feature-card map-card h-100">
+                        <h3>Reserve <span class="map-zh">儲備站</span></h3>
+                        <p class="difficulty">難度：<span class="difficulty-badge">高</span></p>
+                        <p>軍事基地地圖，物資與裝備品質高，同時有強力 AI 與玩家競爭，撤離條件也較複雜，建議熟悉後再挑戰。</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="container content-panel" id="weapons">
+            <h2 class="text-center">武器類型</h2>
+            <p class="text-center section-intro">依作戰距離與用途選擇武器；彈藥的穿透與傷害表現，往往比槍本身更重要。</p>
+            <div class="weapon-filters text-center" role="group" aria-label="武器分類篩選">
+                <button type="button" class="btn btn-outline-warning weapon-filter active" data-filter="all">全部</button>
+                <button type="button" class="btn btn-outline-warning weapon-filter" data-filter="auto">自動武器</button>
+                <button type="button" class="btn btn-outline-warning weapon-filter" data-filter="precision">精準射擊</button>
+                <button type="button" class="btn btn-outline-warning weapon-filter" data-filter="close">近距離</button>
+            </div>
+            <div class="row g-4 mt-2" id="weaponGrid">
+                <div class="col-md-6 col-lg-3 weapon-item" data-category="auto">
+                    <article class="feature-card weapon-card h-100">
+                        <h3>突擊步槍</h3>
+                        <p class="weapon-cat">自動武器</p>
+                        <p>中距離主力，火力與操控兼具，改裝空間大；代表如 AK、M4 系列，彈藥選擇影響穿透表現。</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-3 weapon-item" data-category="auto">
+                    <article class="feature-card weapon-card h-100">
+                        <h3>衝鋒槍</h3>
+                        <p class="weapon-cat">自動武器</p>
+                        <p>射速快、後座力較好控制，近距離壓制力強；面對重甲時更依賴高穿透彈藥或瞄準弱點。</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-3 weapon-item" data-category="auto">
+                    <article class="feature-card weapon-card h-100">
+                        <h3>輕機槍</h3>
+                        <p class="weapon-cat">自動武器</p>
+                        <p>大容量彈匣／彈鏈帶來持續火力，適合守點與壓制，但重量高、機動性較差。</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-3 weapon-item" data-category="precision">
+                    <article class="feature-card weapon-card h-100">
+                        <h3>精準射手步槍</h3>
+                        <p class="weapon-cat">精準射擊</p>
+                        <p>半自動為主，兼顧中長距離精準與連續射擊，適合保持距離、逐一處理目標。</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-3 weapon-item" data-category="precision">
+                    <article class="feature-card weapon-card h-100">
+                        <h3>狙擊步槍</h3>
+                        <p class="weapon-cat">精準射擊</p>
+                        <p>栓動式為主，單發傷害高、射程遠，但容錯率低，需要耐心選位與測距經驗。</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-3 weapon-item" data-category="close">
+                    <article class="feature-card weapon-card h-100">
+                        <h3>霰彈槍</h3>
+                        <p class="weapon-cat">近距離</p>
+                        <p>近距離爆發強，鹿彈與獨頭彈用途不同；距離拉開後效果快速下降，適合室內與轉角戰。</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-3 weapon-item" data-category="close">
+                    <article class="feature-card weapon-card h-100">
+                        <h3>手槍</h3>
+                        <p class="weapon-cat">近距離</p>
+                        <p>副武器定位，輕便便宜，適合預算有限或主武器彈藥耗盡時應急。</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-3 weapon-item" data-category="close">
+                    <article class="feature-card weapon-card h-100">
+                        <h3>近戰與投擲</h3>
+                        <p class="weapon-cat">近距離</p>
+                        <p>近戰武器安靜但風險高；手榴彈等投擲物可用來逼退守點敵人或掩護撤退，使用時注意引信時間。</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="container content-panel" id="traders">
+            <h2 class="text-center">商人</h2>
+            <p class="text-center section-intro">完成商人任務可提升忠誠等級，解鎖更好的商品與價格；不同商人專長不同，記得貨比三家。</p>
+            <div class="row g-4 mt-2">
+                <div class="col-md-6 col-lg-3">
+                    <article class="feature-card trader-card h-100">
+                        <h3>Prapor</h3>
+                        <p>俄羅斯軍火商，出售俄系武器、彈藥與裝備，許多新手任務由他發布。</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <article class="feature-card trader-card h-100">
+                        <h3>Therapist</h3>
+                        <p>醫療用品與食物飲水的主要來源，也收購各類雜物，任務多與醫療、尋物有關。</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <article class="feature-card trader-card h-100">
+                        <h3>Skier</h3>
+                        <p>偏向西方與改裝相關裝備，販售槍械配件、護甲等，任務風格較為強硬。</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <article class="feature-card trader-card h-100">
+                        <h3>Peacekeeper</h3>
+                        <p>聯合國維和部隊背景，以美元交易，出售西方武器與裝備。</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <article class="feature-card trader-card h-100">
+                        <h3>Mechanic</h3>
+                        <p>槍械改裝與電子零件專家，出售配件與高階改裝相關物品。</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <article class="feature-card trader-card h-100">
+                        <h3>Ragman</h3>
+                        <p>服裝與護甲商人，出售背心、背包、頭盔與衣物等穿戴裝備。</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <article class="feature-card trader-card h-100">
+                        <h3>Jaeger</h3>
+                        <p>獵人背景，出售求生、醫療與狙擊相關物品，任務偏向野外與狩獵主題。</p>
+                    </article>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <article class="feature-card trader-card h-100">
+                        <h3>Fence</h3>
+                        <p>黑市商人，販售其他玩家出售的二手物品，價格與庫存浮動，適合撿便宜或應急。</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="container content-panel" id="faq">
+            <h2 class="text-center">常見問題</h2>
+            <div class="accordion faq-accordion mt-4" id="faqAccordion">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="faqHeading1">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse1" aria-expanded="false" aria-controls="faqCollapse1">新手先玩哪張圖比較好？</button>
+                        </h3>
+                        <div id="faqCollapse1" class="accordion-collapse collapse" aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">可以先從 Customs（海關）熟悉基本流程：地圖大小適中、任務多、撤離點相對好認。先用離線或 Scav 模式跑圖認路，再以 PMC 進場做任務，會比較不挫折。</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="faqHeading2">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse2" aria-expanded="false" aria-controls="faqCollapse2">死了裝備會怎樣？</button>
+                        </h3>
+                        <div id="faqCollapse2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">以 PMC 陣亡時，帶入戰局與搜刮到的裝備大多會遺失；放在安全容器裡的物品會保留。事先為裝備投保（保險）後，若裝備沒有被其他玩家帶走，之後有機會由商人寄回。</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="faqHeading3">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse3" aria-expanded="false" aria-controls="faqCollapse3">Scav 模式是什麼？</button>
+                        </h3>
+                        <div id="faqCollapse3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">你扮演塔科夫當地拾荒者，使用隨機配發的裝備進場，成功撤離後搜刮到的物品歸你所有。Scav 模式不損失自己的 PMC 裝備，很適合新手練地圖、賺啟動資金；注意不要主動攻擊其他 AI Scav，以免被全圖 Scav 敵視。</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="faqHeading4">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse4" aria-expanded="false" aria-controls="faqCollapse4">保險有什麼用？</button>
+                        </h3>
+                        <div id="faqCollapse4" class="accordion-collapse collapse" aria-labelledby="faqHeading4" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">進場前可向商人為裝備投保。若你陣亡且裝備未被其他玩家撿走，保險會在一段時間後把裝備寄回你的倉庫；若被撿走則不會回來。保險適合用在較貴的裝備上，消耗品與彈藥通常不值得保。</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="faqHeading5">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse5" aria-expanded="false" aria-controls="faqCollapse5">PvE 和 PvP 差別在哪？</button>
+                        </h3>
+                        <div id="faqCollapse5" class="accordion-collapse collapse" aria-labelledby="faqHeading5" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">PvP 是與其他真實玩家同場競爭，風險與收益都高；PvE 則以 AI 敵人為主，節奏較可控，適合熟悉地圖與機制。兩種模式的進度與可用內容依遊戲版本與官方說明為準。</div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h3 class="accordion-header" id="faqHeading6">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqCollapse6" aria-expanded="false" aria-controls="faqCollapse6">需要什麼電腦配備？</button>
+                        </h3>
+                        <div id="faqCollapse6" class="accordion-collapse collapse" aria-labelledby="faqHeading6" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">《逃離塔科夫》對 CPU、記憶體與顯示卡都有一定要求，實際系統需求與建議配備請以官方網站公布為準；購買前先確認自己的電腦符合需求，並預留足夠的硬碟空間。</div>
+                        </div>
+                    </div>
+            </div>
+        </section>
+
         <section class="container content-panel">
             <div class="row">
                 <div class="col-md-6">
@@ -276,6 +511,7 @@
                     <div class="footer-links">
                         <a href="index.html">首頁</a>
                         <a href="shop.html">遊戲版本</a>
+                        <a href="guide.html">新手指南</a>
                         <a href="contact.html">聯絡</a>
                     </div>
                 </div>
@@ -302,5 +538,7 @@
             </div>
         </div>
     </footer>
+    <button id="backToTop" class="back-to-top" type="button" aria-label="回到頂部">↑</button>
+    <script src="js/main.js"></script>
 </body>
 </html>
